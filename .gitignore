@@ -1,0 +1,29 @@
+# File rahasia & API key (WAJIB di-ignore)
+.env
+backend/.env
+.env.*
+
+# Environment & cache Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Deployment & IDE
+.vscode/
+.idea/
+.vercel/
+
+# File sistem operasi
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Opsional: aktifkan (hapus tanda #) jika tidak ingin upload dataset/model ke GitHub
+.csv
+.joblib
